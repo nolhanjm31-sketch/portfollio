@@ -1,0 +1,70 @@
+/* ── ABOUT PAGE ── */
+
+.about-intro {
+  font-size: 15px;
+  color: var(--text);
+  line-height: 1.85;
+  margin-bottom: 2rem;
+}
+
+.about-intro strong {
+  color: #fff;
+  font-weight: 700;
+}
+
+.about-card-title {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--green);
+  letter-spacing: 0.12em;
+  margin-bottom: 0.7rem;
+}
+
+.about-card-body {
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* ── VALUES ── */
+.values-box {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.value-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid rgba(0, 255, 157, 0.06);
+}
+
+.value-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.value-icon {
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--green);
+  min-width: 28px;
+  padding-top: 2px;
+}
+
+.value-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+.value-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}

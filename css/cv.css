@@ -1,0 +1,67 @@
+/* ── CV PAGE ── */
+
+.cv-block-title {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--green);
+  letter-spacing: 0.14em;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.cv-item {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-left: 1.2rem;
+  border-left: 2px solid var(--border);
+  position: relative;
+}
+
+.cv-item::before {
+  content: '';
+  position: absolute;
+  left: -5px;
+  top: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+.cv-date {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--green);
+  padding-top: 2px;
+  line-height: 1.5;
+}
+
+.cv-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+.cv-where {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.cv-desc {
+  font-size: 13px;
+  color: var(--text);
+  line-height: 1.7;
+  margin-top: 4px;
+}
+
+@media (max-width: 480px) {
+  .cv-item {
+    grid-template-columns: 1fr;
+    gap: 0.3rem;
+  }
+}

@@ -1,0 +1,71 @@
+/* ── PROJECTS PAGE ── */
+
+.proj-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  height: 100%;
+  position: relative;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.proj-card:hover {
+  border-color: rgba(0, 255, 157, 0.45);
+  transform: translateY(-3px);
+}
+
+.proj-card--wip {
+  opacity: 0.55;
+  border-style: dashed;
+}
+
+.proj-card--wip:hover {
+  transform: none;
+}
+
+.proj-num {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: rgba(0, 255, 157, 0.3);
+  position: absolute;
+  top: 1rem;
+  right: 1.2rem;
+}
+
+.proj-icon {
+  font-size: 22px;
+  margin-bottom: 0.7rem;
+}
+
+.proj-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.proj-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.proj-tag {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--green);
+  background: rgba(0, 255, 157, 0.07);
+  border: 1px solid rgba(0, 255, 157, 0.2);
+  border-radius: 3px;
+  padding: 2px 7px;
+  display: inline-block;
+  margin: 2px 2px;
+}
+
+.proj-tag--wip {
+  color: var(--text-muted);
+  background: transparent;
+  border-color: rgba(90, 115, 145, 0.3);
+}
